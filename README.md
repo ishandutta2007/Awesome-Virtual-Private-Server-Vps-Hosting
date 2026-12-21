@@ -63,6 +63,7 @@ Welcome to the definitive guide on **Virtual Private Server (VPS) hosting**, clo
 | **[Hostinger Cloud](https://www.hostinger.com/vps-hosting)** 💼 | Budget-friendly VPS hosting with managed support options, AI assistant tools, and easy control panel setup. | $4.99/month | 30-day money-back guarantee | **~$150M+** (Private Annual Revenue) |
 | **[DreamHost VPS](https://www.dreamhost.com/hosting/vps/)** 🐘 | Managed Linux VPS hosting featuring unmetered bandwidth, pre-configured environment, and 24/7 expert web support. | $10.00/month | 30-day money-back guarantee | **~$70M+** (Private Annual Revenue) |
 | **[Kamatera](https://www.kamatera.com/)** ⚙️ | Highly customizable cloud server instances with instant resource scaling and global cloud datacenters. | $4.00/month | 30-day free trial (up to $100 credit) | **~$50M+** (Private Enterprise Hosting) |
+| **[ServerExpress](https://server.express/vps/)** 🇳🇱 | Amsterdam cloud VPS and Netherlands dedicated servers on the provider's own network (AS203861) and IP space, with extra IPv4 and /29–/24 blocks, 450+ one-click apps (n8n, Coolify, Nextcloud) and crypto payments accepted. | £4.99/month | None advertised | Not disclosed (independent provider run by Miteflux Technologies Ltd, UK) |
 
 ---
 
